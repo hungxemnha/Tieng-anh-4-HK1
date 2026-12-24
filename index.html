@@ -3,49 +3,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ôn Tập Tiếng Anh Lớp 4 - HK1 (Global Success)</title>
+  <title>Ôn Thi HK1 Tiếng Anh Lớp 4 – Min Minh Trúc</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f0f7ff;
+      --bg: #f0f9ff;
       --card: #ffffff;
-      --primary: #2563eb;
-      --primary-dark: #1d4ed8;
+      --primary: #0284c7;
+      --primary-dark: #0369a1;
       --accent: #f59e0b;
       --success: #16a34a;
       --danger: #dc2626;
-      --text: #1e293b;
-      --muted: #64748b;
+      --text: #0f172a;
+      --muted: #475569;
       --border: #e2e8f0;
-      --radius: 18px;
-      --shadow: 0 10px 25px rgba(37, 99, 235, 0.08);
+      --radius: 20px;
+      --shadow: 0 12px 28px rgba(2, 132, 199, 0.1);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: 'Nunito', system-ui, -apple-system, sans-serif;
-      background: linear-gradient(180deg, #e0f2fe 0%, #f8fafc 45%, #fef9c3 100%);
+      background: radial-gradient(circle at top left, #bae6fd 0%, #f8fafc 45%, #fef08a 130%);
       color: var(--text);
       min-height: 100vh;
       padding: 16px;
     }
 
-    .container { max-width: 920px; margin: 0 auto 44px; }
+    .container { max-width: 960px; margin: 0 auto 48px; }
 
     header {
-      background: linear-gradient(135deg, #2563eb, #3b82f6 60%, #0ea5e9);
+      background: linear-gradient(135deg, #0369a1, #0284c7 55%, #06b6d4);
       color: #fff;
-      padding: 22px 24px;
-      border-radius: 24px;
+      padding: 24px;
+      border-radius: 26px;
       box-shadow: var(--shadow);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
+      gap: 16px;
       margin-bottom: 18px;
     }
 
@@ -56,45 +56,43 @@
       background: #fef08a;
       color: #854d0e;
       font-weight: 900;
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       padding: 6px 14px;
       border-radius: 999px;
       margin-bottom: 8px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
     }
 
-    header h1 { font-size: 1.45rem; font-weight: 900; line-height: 1.25; }
-    header p { font-size: 0.95rem; opacity: 0.96; margin-top: 5px; }
+    header h1 { font-size: 1.5rem; font-weight: 900; line-height: 1.25; }
+    header p { font-size: 0.96rem; opacity: 0.96; margin-top: 5px; }
 
-    .header-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
+    .header-right { display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
 
     .greet-btn {
       background: #fff;
-      color: #1d4ed8;
+      color: #0369a1;
       border: none;
-      padding: 8px 14px;
+      padding: 9px 15px;
       border-radius: 999px;
       font-family: inherit;
       font-weight: 900;
-      font-size: 0.88rem;
+      font-size: 0.9rem;
       cursor: pointer;
       box-shadow: 0 4px 12px rgba(15, 23, 42, 0.14);
     }
 
-    .best-score-badge {
-      background: rgba(255, 255, 255, 0.2);
-      border: 1.5px solid rgba(255, 255, 255, 0.45);
-      padding: 10px 14px;
-      border-radius: 14px;
-      font-weight: 800;
-      font-size: 0.92rem;
+    .best-badge {
+      background: rgba(255, 255, 255, 0.22);
+      border: 1.5px solid rgba(255, 255, 255, 0.5);
+      padding: 10px 16px;
+      border-radius: 16px;
       text-align: center;
-      min-width: 145px;
+      font-weight: 800;
+      min-width: 155px;
     }
 
     .tabs {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
       gap: 10px;
       margin-bottom: 18px;
     }
@@ -103,45 +101,44 @@
       border: 2px solid transparent;
       background: #fff;
       color: var(--text);
-      padding: 12px 10px;
+      padding: 13px 10px;
       border-radius: 16px;
       font-family: inherit;
-      font-size: 0.95rem;
-      font-weight: 800;
+      font-size: 0.96rem;
+      font-weight: 900;
       cursor: pointer;
       box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
-      transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+      transition: transform 0.12s ease, border-color 0.15s ease;
     }
 
-    .tab-btn:hover { transform: translateY(-2px); border-color: #93c5fd; }
-    .tab-btn.active { background: var(--primary); color: #fff; box-shadow: 0 8px 18px rgba(37, 99, 235, 0.28); }
+    .tab-btn:hover { transform: translateY(-2px); border-color: #7dd3fc; }
+    .tab-btn.active { background: var(--primary); color: #fff; box-shadow: 0 8px 18px rgba(2, 132, 199, 0.3); }
 
     .card {
       background: var(--card);
       border-radius: var(--radius);
-      padding: 20px;
+      padding: 22px;
       box-shadow: var(--shadow);
+      border: 1px solid #e2e8f0;
       margin-bottom: 16px;
-      border: 1px solid #eef2f7;
     }
 
-    .section-title { font-size: 1.2rem; font-weight: 900; color: var(--primary-dark); margin-bottom: 6px; }
-    .section-sub { color: var(--muted); font-size: 0.93rem; margin-bottom: 14px; }
+    .section-title { font-size: 1.24rem; font-weight: 900; color: var(--primary-dark); margin-bottom: 4px; }
+    .section-sub { color: var(--muted); font-size: 0.94rem; margin-bottom: 14px; }
 
-    .group-heading {
-      background: #eff6ff;
-      border-left: 5px solid var(--primary);
-      padding: 10px 14px;
-      border-radius: 10px;
-      font-weight: 900;
-      color: #1e3a8a;
-      margin: 18px 0 12px;
-      font-size: 1.02rem;
-    }
-
-    .spelling-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    .audio-bar {
+      background: #fff7ed;
+      border: 1.5px solid #fdba74;
+      color: #9a3412;
+      padding: 12px 14px;
+      border-radius: 14px;
+      font-size: 0.9rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
       gap: 10px;
     }
 
@@ -149,74 +146,217 @@
       background: #f8fafc;
       border: 1.5px solid var(--border);
       border-radius: 16px;
-      padding: 14px;
+      padding: 15px;
       margin-bottom: 12px;
     }
 
     .question-box.correct { border-color: var(--success); background: #f0fdf4; }
     .question-box.wrong { border-color: var(--danger); background: #fef2f2; }
 
-    .q-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
-    .q-title { font-weight: 800; font-size: 0.98rem; }
+    .q-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .q-title { font-weight: 800; font-size: 1rem; display: flex; align-items: center; gap: 8px; }
+    .topic-tag {
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 0.78rem;
+      font-weight: 900;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .audio-group { display: flex; gap: 6px; flex-wrap: wrap; }
 
     .audio-btn {
       background: #f59e0b;
       color: #fff;
       border: none;
-      padding: 7px 13px;
+      padding: 7px 12px;
       border-radius: 999px;
       font-family: inherit;
       font-weight: 800;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       cursor: pointer;
     }
 
-    .options { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; margin-top: 8px; }
-    .opt-label {
-      display: flex; align-items: center; gap: 8px; background: #fff; border: 2px solid var(--border);
-      padding: 10px 12px; border-radius: 12px; cursor: pointer; font-weight: 700;
+    .audio-btn.slow { background: #ea580c; }
+    .audio-btn.speaking { outline: 3px solid #fde047; }
+
+    .transcript-line {
+      font-size: 0.86rem;
+      color: #0369a1;
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: none;
     }
+    .transcript-line.show { display: block; }
+
+    .options {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 9px;
+      margin-top: 6px;
+    }
+
+    .opt-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      border: 2px solid var(--border);
+      padding: 10px 12px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
     .opt-label input { accent-color: var(--primary); width: 17px; height: 17px; }
 
-    .feedback { margin-top: 8px; font-size: 0.88rem; font-weight: 800; }
+    .feedback { margin-top: 8px; font-size: 0.89rem; font-weight: 900; }
     .feedback.ok { color: var(--success); }
     .feedback.no { color: var(--danger); }
 
     .primary-btn {
-      background: var(--primary); color: #fff; border: none; padding: 12px 22px;
-      border-radius: 14px; font-family: inherit; font-weight: 900; font-size: 1rem; cursor: pointer;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-weight: 900;
+      font-size: 1rem;
+      cursor: pointer;
     }
+
     .secondary-btn {
-      background: #e2e8f0; color: #0f172a; border: none; padding: 12px 18px;
-      border-radius: 14px; font-family: inherit; font-weight: 800; font-size: 0.95rem; cursor: pointer;
+      background: #e2e8f0;
+      color: #0f172a;
+      border: none;
+      padding: 12px 18px;
+      border-radius: 14px;
+      font-family: inherit;
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
     }
-    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 14px; }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 
     .score-banner {
-      display: none; margin-top: 14px; padding: 14px 16px; border-radius: 14px;
-      background: #eff6ff; border: 2px solid #93c5fd; font-weight: 900; font-size: 1.05rem; color: #1e3a8a;
+      display: none;
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: #eff6ff;
+      border: 2px solid #7dd3fc;
+      font-weight: 900;
+      font-size: 1.05rem;
+      color: #0c4a6e;
     }
     .score-banner.show { display: block; }
 
-    .flashcard-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin-bottom: 16px; }
-    .flashcard { background: #fffbeb; border: 2px solid #fde68a; border-radius: 16px; padding: 14px; cursor: pointer; }
-    .flashcard .unit { font-size: 0.78rem; font-weight: 900; color: #b45309; text-transform: uppercase; margin-bottom: 4px; }
-    .flashcard .front { font-weight: 900; font-size: 1rem; }
-    .flashcard .back { margin-top: 8px; padding-top: 8px; border-top: 1px dashed #fcd34d; font-weight: 700; color: #0369a1; display: none; }
+    .flashcard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .flashcard {
+      background: #fffbeb;
+      border: 2px solid #fde68a;
+      border-radius: 16px;
+      padding: 14px;
+      cursor: pointer;
+    }
+    .flashcard .unit { font-size: 0.78rem; font-weight: 900; color: #b45309; text-transform: uppercase; }
+    .flashcard .front { font-weight: 900; font-size: 1rem; margin: 4px 0 8px; }
+    .flashcard .back {
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed #fcd34d;
+      font-weight: 800;
+      color: #0369a1;
+      display: none;
+    }
     .flashcard.flipped .back { display: block; }
 
-    .reading-box { background: #fefce8; border: 2px solid #fde047; border-radius: 14px; padding: 14px; margin-bottom: 12px; line-height: 1.6; font-weight: 700; }
-    .word-bank { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
-    .word-chip { background: #e0f2fe; color: #0369a1; border: 1.5px solid #7dd3fc; padding: 6px 12px; border-radius: 999px; font-family: inherit; font-weight: 800; cursor: pointer; }
-    .answer-strip { min-height: 44px; background: #fff; border: 2px dashed #94a3b8; border-radius: 12px; padding: 8px 10px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .reading-box {
+      background: #fefce8;
+      border: 2px solid #fde047;
+      border-radius: 16px;
+      padding: 15px;
+      margin-bottom: 12px;
+      line-height: 1.65;
+      font-weight: 700;
+    }
 
-    .text-input { width: 100%; padding: 10px 12px; border: 2px solid var(--border); border-radius: 12px; font-family: inherit; font-size: 0.96rem; font-weight: 800; }
+    .group-heading {
+      background: #eff6ff;
+      border-left: 5px solid var(--primary);
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 900;
+      color: #0c4a6e;
+      margin: 18px 0 12px;
+    }
+
+    .spelling-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 10px;
+    }
+
+    .text-input {
+      width: 100%;
+      padding: 10px 12px;
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 800;
+    }
     .text-input:focus { outline: none; border-color: var(--primary); }
 
-    .audio-note { background: #fff7ed; border: 1px solid #fdba74; color: #9a3412; padding: 10px 12px; border-radius: 12px; font-size: 0.88rem; font-weight: 700; margin-bottom: 12px; }
+    .word-bank { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+    .word-chip {
+      background: #e0f2fe;
+      color: #0369a1;
+      border: 1.5px solid #7dd3fc;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .answer-strip {
+      min-height: 44px;
+      background: #fff;
+      border: 2px dashed #94a3b8;
+      border-radius: 12px;
+      padding: 8px 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .timer {
+      background: #fee2e2;
+      color: #b91c1c;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 900;
+    }
+    .exam-meta { font-size: 0.9rem; font-weight: 800; color: #0369a1; margin-bottom: 10px; }
     .hidden { display: none !important; }
-    .timer { background: #fee2e2; color: #b91c1c; padding: 6px 12px; border-radius: 999px; font-weight: 900; font-size: 0.95rem; }
-    .exam-meta { font-size: 0.88rem; font-weight: 800; color: #0369a1; margin-bottom: 10px; }
   </style>
 </head>
 <body>
@@ -224,34 +364,35 @@
     <header>
       <div>
         <div class="welcome-pill">👑 Chào mừng cô chủ Min Minh Trúc đã đến sân chơi Tiếng Anh!</div>
-        <h1>Ôn Tập Tiếng Anh Lớp 4 – Học Kỳ I</h1>
-        <p>Chúc cô chủ học thật vui, chinh phục điểm 10 Global Success (Starter → Unit 10) nha!</p>
+        <h1>Ôn Thi Học Kỳ I – Tiếng Anh Lớp 4</h1>
+        <p>Global Success (Starter → Unit 10) • Trực quan • Âm thanh chuẩn • Đề thi ngẫu nhiên</p>
       </div>
-      <div class="header-actions">
-        <button class="greet-btn" type="button" onclick="speakText('Hello Min Minh Truc! Welcome back and have fun learning English!')">
+      <div class="header-right">
+        <button class="greet-btn" type="button" onclick="speakText('Hello Min Minh Truc! Let us get 10 points in English today!', 0.9, this)">
           🎉 Nghe lời chào cô chủ
         </button>
-        <div class="best-score-badge">
-          🏆 Điểm cao nhất<br />
+        <div class="best-badge">
+          🏆 Kỷ lục của bé<br />
           <span id="bestScoreText">Chưa có</span>
         </div>
       </div>
     </header>
 
     <div class="tabs">
-      <button class="tab-btn active" onclick="showTab('listening', this)">🎧 Nghe</button>
+      <button class="tab-btn active" onclick="showTab('listening', this)">🎧 Nghe (12)</button>
       <button class="tab-btn" onclick="showTab('speaking', this)">🗣️ Nói</button>
-      <button class="tab-btn" onclick="showTab('reading', this)">📖 Đọc</button>
-      <button class="tab-btn" onclick="showTab('writing', this)">✍️ Viết</button>
+      <button class="tab-btn" onclick="showTab('reading', this)">📖 Đọc (10)</button>
+      <button class="tab-btn" onclick="showTab('writing', this)">✍️ Viết (Full)</button>
       <button class="tab-btn" onclick="showTab('exam', this)">📝 Thi thử</button>
     </div>
 
     <!-- LISTENING -->
     <section id="tab-listening" class="card">
-      <div class="section-title">1. Kỹ năng Nghe (Listening)</div>
-      <div class="section-sub">Cô chủ Min Minh Trúc bấm nút <strong>🔊 Nghe</strong> ở từng câu và chọn đáp án đúng nhé.</div>
-      <div class="audio-note" id="audioStatus">
-        💡 Mẹo: Nếu mở qua Zalo không thấy tiếng, bé hãy bấm dấu <strong>⋯</strong> và chọn <strong>Mở bằng Chrome / Safari</strong>.
+      <div class="section-title">1. Kỹ năng Nghe (Listening – 10 Chủ đề)</div>
+      <div class="section-sub">Bấm <strong>🔊 Nghe</strong> (hoặc <strong>🐢 Chậm</strong>) rồi chọn đáp án. Có thể bật <strong>Hiện lời đọc</strong> để đối chiếu.</div>
+      <div class="audio-bar">
+        <span id="audioStatus">💡 Mẹo: Nếu mở qua Zalo không thấy tiếng, bấm <strong>⋯</strong> → <strong>Mở bằng Chrome / Safari</strong>.</span>
+        <button class="secondary-btn" type="button" style="padding:7px 12px;font-size:0.85rem;" onclick="toggleTranscripts()">👁️ Hiện/Ẩn lời đọc</button>
       </div>
       <div id="listeningContainer"></div>
       <div class="actions">
@@ -264,10 +405,10 @@
     <!-- SPEAKING -->
     <section id="tab-speaking" class="card hidden">
       <div class="section-title">2. Kỹ năng Nói (Speaking – Unit 1 → Unit 10)</div>
-      <div class="section-sub">Chạm vào thẻ để lật xem câu trả lời mẫu và bấm <strong>🔊</strong> để nghe phát âm.</div>
+      <div class="section-sub">Chạm vào thẻ để xem câu trả lời mẫu, bấm 🔊 để luyện nói theo.</div>
       <div class="flashcard-grid" id="flashcardsContainer"></div>
       <hr style="border:none;border-top:1px solid var(--border);margin:18px 0;" />
-      <div class="section-title">Bài tập chọn câu trả lời giao tiếp</div>
+      <div class="section-title">Luyện hội thoại trắc nghiệm (8 câu)</div>
       <div id="speakingQuizContainer"></div>
       <div class="actions">
         <button class="primary-btn" onclick="gradeSpeaking()">Chấm điểm Nói</button>
@@ -278,8 +419,8 @@
 
     <!-- READING -->
     <section id="tab-reading" class="card hidden">
-      <div class="section-title">3. Kỹ năng Đọc (Reading)</div>
-      <div class="section-sub">Đọc 2 đoạn văn theo chủ điểm <em>Me and My Friends</em> & <em>Me and My School</em>.</div>
+      <div class="section-title">3. Kỹ năng Đọc (Reading – Me & My Friends / Me & My School)</div>
+      <div class="section-sub">Đọc kỹ 2 đoạn văn ngắn và hoàn thành 10 câu hỏi (True/False, chọn đáp án, điền từ).</div>
       <div id="readingContainer"></div>
       <div class="actions">
         <button class="primary-btn" onclick="gradeReading()">Chấm điểm Đọc</button>
@@ -290,23 +431,23 @@
 
     <!-- WRITING -->
     <section id="tab-writing" class="card hidden">
-      <div class="section-title">4. Kỹ năng Viết đầy đủ (Writing – Global Success HK1)</div>
-      <div class="section-sub">Ôn đủ 7 thứ trong tuần, 12 tháng trong năm, quốc gia, môn học, địa điểm/hoạt động, sắp xếp câu và viết câu trả lời ngắn.</div>
+      <div class="section-title">4. Kỹ năng Viết đầy đủ (Writing)</div>
+      <div class="section-sub">7 thứ trong tuần, 12 tháng trong năm, quốc gia, số đếm/giờ, môn học, địa điểm/hoạt động, sắp xếp câu và trả lời ngắn.</div>
       <div id="writingContainer"></div>
       <div class="actions">
         <button class="primary-btn" onclick="gradeWriting()">Chấm điểm toàn bộ phần Viết</button>
-        <button class="secondary-btn" onclick="renderWriting()">Làm lại từ đầu</button>
+        <button class="secondary-btn" onclick="renderWriting()">Làm lại</button>
       </div>
       <div class="score-banner" id="writingResult"></div>
     </section>
 
-    <!-- FULL EXAM -->
+    <!-- EXAM -->
     <section id="tab-exam" class="card hidden">
       <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:8px;">
         <div class="section-title" style="margin:0;">5. Thi thử Tổng hợp – Đề ngẫu nhiên (Thang điểm 10)</div>
         <div class="timer">⏱️ <span id="timerDisplay">15:00</span></div>
       </div>
-      <div class="exam-meta" id="examMeta">🎲 Đề số #1 • Bốc ngẫu nhiên 10 câu từ ngân hàng 24 câu</div>
+      <div class="exam-meta" id="examMeta">🎲 Đang chuẩn bị đề...</div>
       <div id="examContainer"></div>
       <div class="actions">
         <button class="primary-btn" onclick="gradeExam()">Nộp bài & Chấm điểm</button>
@@ -317,14 +458,36 @@
   </div>
 
   <script>
-    const BEST_KEY = 'eng4_hk1_best_score';
+    const BEST_KEY = 'eng4_hk1_best_score_v2';
+    let showTranscript = false;
+    let audioCtx = null;
 
-    function updateBestScoreDisplay() {
-      const best = localStorage.getItem(BEST_KEY);
-      document.getElementById('bestScoreText').textContent = best ? `${best} / 10 điểm` : 'Chưa có';
+    function playChime(ok) {
+      try {
+        audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = ok ? 'triangle' : 'sine';
+        osc.frequency.value = ok ? 660 : 240;
+        gain.gain.value = 0.06;
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.16);
+      } catch (_) {}
     }
 
-    function speakText(text) {
+    function pickEnglishVoice() {
+      const voices = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+      const prefs = ['en-US', 'en-GB', 'en_US', 'en_GB'];
+      for (const p of prefs) {
+        const v = voices.find(item => item.lang && item.lang.replace('_', '-').toLowerCase() === p.toLowerCase());
+        if (v) return v;
+      }
+      return voices.find(item => item.lang && item.lang.toLowerCase().startsWith('en')) || null;
+    }
+
+    function speakText(text, rate = 0.9, btn = null) {
       const status = document.getElementById('audioStatus');
       if (!('speechSynthesis' in window)) {
         if (status) status.textContent = '⚠️ Trình duyệt này không hỗ trợ đọc giọng nói. Hãy mở bằng Chrome hoặc Safari.';
@@ -334,18 +497,31 @@
         window.speechSynthesis.cancel();
         const utter = new SpeechSynthesisUtterance(text);
         utter.lang = 'en-US';
-        utter.rate = 0.88;
-        const voices = window.speechSynthesis.getVoices();
-        const enVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('en-')) || null;
-        if (enVoice) utter.voice = enVoice;
+        utter.rate = rate;
+        const voice = pickEnglishVoice();
+        if (voice) utter.voice = voice;
+
+        document.querySelectorAll('.audio-btn.speaking').forEach(el => el.classList.remove('speaking'));
+        if (btn) btn.classList.add('speaking');
+
+        utter.onend = () => { if (btn) btn.classList.remove('speaking'); };
+        utter.onerror = () => {
+          if (btn) btn.classList.remove('speaking');
+          if (status) status.textContent = '⚠️ Chưa phát được giọng đọc. Kiểm tra âm lượng hoặc mở bằng Chrome/Safari.';
+        };
         window.speechSynthesis.speak(utter);
-      } catch (e) {
-        if (status) status.textContent = '⚠️ Lỗi phát âm thanh trên trình duyệt này.';
+      } catch (_) {
+        if (status) status.textContent = '⚠️ Lỗi phát âm thanh trên thiết bị này.';
       }
     }
 
     if ('speechSynthesis' in window) {
-      window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+      window.speechSynthesis.onvoiceschanged = () => pickEnglishVoice();
+    }
+
+    function updateBestScoreDisplay() {
+      const best = localStorage.getItem(BEST_KEY);
+      document.getElementById('bestScoreText').textContent = best ? `${best} / 10 điểm` : 'Chưa có';
     }
 
     function shuffleArray(arr) {
@@ -363,30 +539,42 @@
       ['listening', 'speaking', 'reading', 'writing', 'exam'].forEach(id => {
         document.getElementById('tab-' + id).classList.toggle('hidden', id !== name);
       });
-      if (name === 'exam') startExam(true);
+      if (name === 'exam' && activeExam.length === 0) startExam(true);
     }
 
+    // 1. LISTENING (12 questions)
     const listeningData = [
-      { audio: "Hi, I'm Minh. I'm from Viet Nam.", q: "1. Where is Minh from?", opts: ["Australia", "Viet Nam", "Japan", "America"], ans: 1 },
-      { audio: "It's seven fifteen. I go to school at seven fifteen.", q: "2. What time does he go to school?", opts: ["7:05", "7:15", "7:30", "7:45"], ans: 1 },
-      { audio: "Today is Thursday. I have Music and English.", q: "3. What day is it today?", opts: ["Tuesday", "Wednesday", "Thursday", "Friday"], ans: 2 },
-      { audio: "My birthday is in October.", q: "4. When is her birthday?", opts: ["August", "September", "October", "November"], ans: 2 },
-      { audio: "I want some noodles and orange juice, please.", q: "5. What does he want to eat and drink?", opts: ["Rice and milk", "Noodles and orange juice", "Bread and water", "Chips and lemonade"], ans: 1 },
-      { audio: "My school is in the mountains.", q: "6. Where is her school?", opts: ["In the city", "In the village", "In the mountains", "By the sea"], ans: 2 },
-      { audio: "I like Art because I want to be a painter.", q: "7. What is his favourite subject?", opts: ["Maths", "IT", "Art", "PE"], ans: 2 },
-      { audio: "Our sports day is in November.", q: "8. When is their sports day?", opts: ["September", "October", "November", "December"], ans: 2 }
+      { tag: "🌏 Quốc gia", audio: "Hello, I'm Lucy. I'm from Australia.", q: "1. Where is Lucy from?", opts: ["Viet Nam", "Australia", "Japan", "America"], ans: 1 },
+      { tag: "⏰ Giờ giấc", audio: "It's seven fifteen. I go to school at seven fifteen.", q: "2. What time does he go to school?", opts: ["7:05", "7:15", "7:30", "7:45"], ans: 1 },
+      { tag: "📅 Thứ", audio: "Today is Wednesday. We have Music and English.", q: "3. What day is it today?", opts: ["Tuesday", "Wednesday", "Thursday", "Friday"], ans: 1 },
+      { tag: "🎂 Sinh nhật", audio: "My birthday is in October.", q: "4. When is her birthday?", opts: ["August", "September", "October", "November"], ans: 2 },
+      { tag: "🍜 Món ăn/đồ uống", audio: "I want some noodles and orange juice, please.", q: "5. What does he want?", opts: ["Rice and milk", "Noodles and orange juice", "Bread and water", "Chips and tea"], ans: 1 },
+      { tag: "🚴 Khả năng", audio: "Yes, I can ride a bike, but I can't swim.", q: "6. What can she do?", opts: ["Swim", "Ride a bike", "Play piano", "Cook"], ans: 1 },
+      { tag: "🏫 Trường học", audio: "My school is in the mountains.", q: "7. Where is her school?", opts: ["In the city", "In the village", "In the mountains", "By the sea"], ans: 2 },
+      { tag: "📚 Thời khóa biểu", audio: "I have Maths, Vietnamese and IT on Mondays.", q: "8. Which subject does he have on Mondays?", opts: ["Art", "IT", "PE", "Music"], ans: 1 },
+      { tag: "🎨 Môn yêu thích", audio: "I like Art because I want to be a painter.", q: "9. Why does he like Art?", opts: ["It's easy", "He wants to be a painter", "It's fun", "He has friends"], ans: 1 },
+      { tag: "🏅 Sports day", audio: "Our sports day is in November.", q: "10. When is their sports day?", opts: ["September", "October", "November", "December"], ans: 2 },
+      { tag: "🏖️ Kỳ nghỉ", audio: "Last summer, I was on the beach with my family.", q: "11. Where was she last summer?", opts: ["At the zoo", "On the beach", "At school", "In town"], ans: 1 },
+      { tag: "🔤 Phonics", audio: "Look at the bird in the purple shirt.", q: "12. Nghe nhận diện âm /ɜː/ (ir/ur):", opts: ["bird, purple, shirt", "cat, hat, map", "sun, cup, bus", "pen, red, ten"], ans: 0 }
     ];
+
+    function toggleTranscripts() {
+      showTranscript = !showTranscript;
+      document.querySelectorAll('.transcript-line').forEach(el => el.classList.toggle('show', showTranscript));
+    }
 
     function renderListening() {
       document.getElementById('listeningContainer').innerHTML = listeningData.map((item, i) => `
         <div class="question-box" id="l-box-${i}">
           <div class="q-header">
-            <span class="q-title">${item.q}</span>
-            <button class="audio-btn" type="button" onclick="speakText(\`${item.audio}\`)">🔊 Nghe câu ${i + 1}</button>
+            <span class="q-title">${item.q} <span class="topic-tag">${item.tag}</span></span>
+            <div class="audio-group">
+              <button class="audio-btn" type="button" onclick="speakText(\`${item.audio}\`, 0.9, this)">🔊 Nghe</button>
+              <button class="audio-btn slow" type="button" onclick="speakText(\`${item.audio}\`, 0.72, this)">🐢 Chậm</button>
+            </div>
           </div>
-          <div class="options">
-            ${item.opts.map((o, j) => `<label class="opt-label"><input type="radio" name="l-${i}" value="${j}" /> ${o}</label>`).join('')}
-          </div>
+          <div class="transcript-line ${showTranscript ? 'show' : ''}">🗣️ "${item.audio}"</div>
+          <div class="options">${item.opts.map((o, j) => `<label class="opt-label"><input type="radio" name="l-${i}" value="${j}" /> ${o}</label>`).join('')}</div>
           <div class="feedback" id="l-fb-${i}"></div>
         </div>
       `).join('');
@@ -406,30 +594,35 @@
           b.classList.add('wrong'); fb.className = 'feedback no'; fb.textContent = `❌ Đáp án đúng: ${item.opts[item.ans]}`;
         }
       });
+      playChime(score >= listeningData.length / 2);
       const res = document.getElementById('listeningResult');
-      res.textContent = `Kết quả Nghe của cô chủ Min Minh Trúc: ${score} / ${listeningData.length} câu đúng (${((score / listeningData.length) * 10).toFixed(1)} điểm)`;
+      res.textContent = `Kết quả Nghe của cô chủ Min Minh Trúc: ${score} / ${listeningData.length} (${((score / listeningData.length) * 10).toFixed(1)} điểm)`;
       res.classList.add('show');
     }
 
+    // 2. SPEAKING
     const flashcards = [
-      { unit: "Unit 1 • Countries", q: "Where are you from?", a: "I'm from Viet Nam. / She's from Japan." },
-      { unit: "Unit 2 • Time", q: "What time is it? / What time do you get up?", a: "It's 6:30. / I get up at 6:00." },
-      { unit: "Unit 3 • Weekdays", q: "What day is it today?", a: "It's Monday. I study at school." },
-      { unit: "Unit 4 • Birthday", q: "When's your birthday? What do you want to eat?", a: "It's in May. I want some chicken." },
-      { unit: "Unit 5 • Abilities", q: "Can you ride a bike / swim?", a: "Yes, I can. / No, I can't." },
-      { unit: "Unit 6 • School", q: "Where's your school?", a: "It's in the city / village." },
-      { unit: "Unit 7 • Timetable", q: "What subjects do you have today?", a: "I have English, Maths and IT." },
-      { unit: "Unit 8 • Favourite", q: "Why do you like English?", a: "Because I want to be an English teacher." },
-      { unit: "Unit 9 • Sports day", q: "When's your sports day?", a: "It's in October / November." },
-      { unit: "Unit 10 • Summer", q: "Where were you last summer?", a: "I was at the beach / in the countryside." }
+      { unit: "Unit 1", q: "Where are you / is she from?", a: "I'm from Viet Nam. / She's from Japan." },
+      { unit: "Unit 2", q: "What time is it? / What time do you...?", a: "It's 6:30. / I get up at 6:00." },
+      { unit: "Unit 3", q: "What day is it today? / What do you do on...?", a: "It's Monday. I go to school." },
+      { unit: "Unit 4", q: "When's your birthday? / What do you want to eat?", a: "It's in May. I want some chicken." },
+      { unit: "Unit 5", q: "Can you / he swim?", a: "Yes, I can. / No, he can't." },
+      { unit: "Unit 6", q: "Where's your school? / How many...?", a: "It's in the city. There are two." },
+      { unit: "Unit 7", q: "What subjects do you have today?", a: "I have English, Maths and IT." },
+      { unit: "Unit 8", q: "What's your favourite subject? Why?", a: "Art. Because I want to be a painter." },
+      { unit: "Unit 9", q: "When's your sports day? Is it in...?", a: "It's in November. Yes, it is." },
+      { unit: "Unit 10", q: "Were you... / Where were you last summer?", a: "Yes, I was. / I was at the beach." }
     ];
 
     const speakingQuiz = [
-      { q: "1. Where's he from?", opts: ["He's from Malaysia.", "He's nine years old.", "It's in June."], ans: 0 },
+      { q: "1. Where's he from?", opts: ["He's from Malaysia.", "He's ten.", "In June."], ans: 0 },
       { q: "2. What time do you have breakfast?", opts: ["I like milk.", "At six thirty.", "Yes, I can."], ans: 1 },
-      { q: "3. Can your sister play the piano?", opts: ["No, she can't.", "It's in the town.", "I have PE."], ans: 0 },
-      { q: "4. Why do you like Maths?", opts: ["It's on Friday.", "Because I want to be a maths teacher.", "I was in Da Nang."], ans: 1 },
-      { q: "5. Were you at the zoo last weekend?", opts: ["Yes, I was.", "I want some chips.", "It's in August."], ans: 0 }
+      { q: "3. What do you do on Saturdays?", opts: ["I visit my grandparents.", "It's in the town.", "I have PE."], ans: 0 },
+      { q: "4. What do you want to drink?", opts: ["Some lemonade, please.", "Some rice, please.", "On Monday."], ans: 0 },
+      { q: "5. Can your brother play football?", opts: ["Yes, he can.", "In the mountains.", "It's 7:00."], ans: 0 },
+      { q: "6. When do you have English?", opts: ["On Tuesdays and Fridays.", "From Japan.", "Yes, I was."], ans: 0 },
+      { q: "7. Why do you like Maths?", opts: ["Because I want to be a maths teacher.", "It's on Friday.", "At the zoo."], ans: 0 },
+      { q: "8. Where were you last summer?", opts: ["I was in the countryside.", "I want some chips.", "Yes, I do."], ans: 0 }
     ];
 
     function renderFlashcards() {
@@ -437,7 +630,7 @@
         <div class="flashcard" onclick="this.classList.toggle('flipped')">
           <div class="unit">${f.unit}</div>
           <div class="front">${f.q}</div>
-          <div style="margin-top:6px;"><button class="audio-btn" type="button" onclick="event.stopPropagation(); speakText(\`${f.q} ${f.a}\`)">🔊 Nghe mẫu</button></div>
+          <button class="audio-btn" type="button" onclick="event.stopPropagation(); speakText(\`${f.q} ${f.a}\`, 0.88, this)">🔊 Nghe mẫu</button>
           <div class="back">💬 ${f.a}</div>
         </div>
       `).join('');
@@ -446,7 +639,10 @@
     function renderSpeakingQuiz() {
       document.getElementById('speakingQuizContainer').innerHTML = speakingQuiz.map((item, i) => `
         <div class="question-box" id="s-box-${i}">
-          <div class="q-title">${item.q}</div>
+          <div class="q-header">
+            <span class="q-title">${item.q}</span>
+            <button class="audio-btn" type="button" onclick="speakText(\`${item.q}\`, 0.9, this)">🔊 Nghe câu hỏi</button>
+          </div>
           <div class="options">${item.opts.map((o, j) => `<label class="opt-label"><input type="radio" name="s-${i}" value="${j}" /> ${o}</label>`).join('')}</div>
           <div class="feedback" id="s-fb-${i}"></div>
         </div>
@@ -467,18 +663,24 @@
           b.classList.add('wrong'); fb.className = 'feedback no'; fb.textContent = `❌ Đáp án đúng: ${item.opts[item.ans]}`;
         }
       });
+      playChime(score >= speakingQuiz.length / 2);
       const res = document.getElementById('speakingResult');
-      res.textContent = `Kết quả Nói của cô chủ Min Minh Trúc: ${score} / ${speakingQuiz.length} câu đúng (${((score / speakingQuiz.length) * 10).toFixed(1)} điểm)`;
+      res.textContent = `Kết quả Nói của cô chủ Min Minh Trúc: ${score} / ${speakingQuiz.length} (${((score / speakingQuiz.length) * 10).toFixed(1)} điểm)`;
       res.classList.add('show');
     }
 
+    // 3. READING (10 questions)
     const readingQuestions = [
-      { passage: "My name is Mai. I'm from Viet Nam. My birthday is in April. I can swim and ride a bike, but I can't play the guitar. On Sundays, I visit my grandparents.", q: "1. Mai is from Viet Nam.", opts: ["True", "False"], ans: 0 },
+      { passage: "Đoạn 1 (Me and My Friends): Hi, I'm Mai. I'm from Viet Nam. My birthday is in April. I can swim and ride a bike, but I can't play the guitar. On Sundays, I visit my grandparents and eat noodles.", q: "1. Mai is from Viet Nam.", opts: ["True", "False"], ans: 0 },
       { passage: "", q: "2. Her birthday is in August.", opts: ["True", "False"], ans: 1 },
       { passage: "", q: "3. She can play the guitar.", opts: ["True", "False"], ans: 1 },
-      { passage: "Ben's school is in the city. There are two playgrounds and a big library. On Tuesdays, he has English, Maths and IT. His favourite subject is IT because he likes computers. Last summer, he was on the beach with his family.", q: "4. Where is Ben's school?", opts: ["In the village", "In the city", "In the mountains"], ans: 1 },
-      { passage: "", q: "5. What is Ben's favourite subject?", opts: ["English", "Maths", "IT"], ans: 2 },
-      { passage: "", q: "6. Where was Ben last summer?", opts: ["On the beach", "At the zoo", "At school"], ans: 0 }
+      { passage: "", q: "4. On Sundays, she visits her grandparents.", opts: ["True", "False"], ans: 0 },
+      { passage: "", q: "5. What does she eat on Sundays?", opts: ["Noodles", "Pizza", "Bread"], ans: 0 },
+      { passage: "Đoạn 2 (Me and My School): Ben's school is in the city. There are two playgrounds and a big library. On Tuesdays, he has English, Maths and IT. His favourite subject is IT. Last summer, he was on the beach with his family.", q: "6. Where is Ben's school?", opts: ["In the village", "In the city", "In the mountains"], ans: 1 },
+      { passage: "", q: "7. How many playgrounds are there?", opts: ["One", "Two", "Three"], ans: 1 },
+      { passage: "", q: "8. What is Ben's favourite subject?", opts: ["English", "Maths", "IT"], ans: 2 },
+      { passage: "", q: "9. Where was Ben last summer?", opts: ["On the beach", "At the zoo", "At school"], ans: 0 },
+      { passage: "", q: "10. Điền từ: I have Music ___ Thursdays.", opts: ["on", "in", "at"], ans: 0 }
     ];
 
     function renderReading() {
@@ -506,14 +708,16 @@
           b.classList.add('wrong'); fb.className = 'feedback no'; fb.textContent = `❌ Đáp án đúng: ${item.opts[item.ans]}`;
         }
       });
+      playChime(score >= readingQuestions.length / 2);
       const res = document.getElementById('readingResult');
-      res.textContent = `Kết quả Đọc của cô chủ Min Minh Trúc: ${score} / ${readingQuestions.length} câu đúng (${((score / readingQuestions.length) * 10).toFixed(1)} điểm)`;
+      res.textContent = `Kết quả Đọc của cô chủ Min Minh Trúc: ${score} / ${readingQuestions.length} (${((score / readingQuestions.length) * 10).toFixed(1)} điểm)`;
       res.classList.add('show');
     }
 
+    // 4. WRITING FULL
     const spellingGroups = [
       {
-        title: "A. 7 thứ trong tuần (Days of the week)",
+        title: "A. 7 thứ trong tuần",
         items: [
           { clue: "Thứ Hai", ans: "monday" }, { clue: "Thứ Ba", ans: "tuesday" }, { clue: "Thứ Tư", ans: "wednesday" },
           { clue: "Thứ Năm", ans: "thursday" }, { clue: "Thứ Sáu", ans: "friday" }, { clue: "Thứ Bảy", ans: "saturday" },
@@ -521,21 +725,20 @@
         ]
       },
       {
-        title: "B. 12 tháng trong năm (Months of the year)",
+        title: "B. 12 tháng trong năm",
         items: [
-          { clue: "Tháng Một", ans: "january" }, { clue: "Tháng Hai", ans: "february" }, { clue: "Tháng Ba", ans: "march" },
-          { clue: "Tháng Tư", ans: "april" }, { clue: "Tháng Năm", ans: "may" }, { clue: "Tháng Sáu", ans: "june" },
-          { clue: "Tháng Bảy", ans: "july" }, { clue: "Tháng Tám", ans: "august" }, { clue: "Tháng Chín", ans: "september" },
-          { clue: "Tháng Mười", ans: "october" }, { clue: "Tháng Mười Một", ans: "november" }, { clue: "Tháng Mười Hai", ans: "december" }
+          { clue: "Tháng 1", ans: "january" }, { clue: "Tháng 2", ans: "february" }, { clue: "Tháng 3", ans: "march" },
+          { clue: "Tháng 4", ans: "april" }, { clue: "Tháng 5", ans: "may" }, { clue: "Tháng 6", ans: "june" },
+          { clue: "Tháng 7", ans: "july" }, { clue: "Tháng 8", ans: "august" }, { clue: "Tháng 9", ans: "september" },
+          { clue: "Tháng 10", ans: "october" }, { clue: "Tháng 11", ans: "november" }, { clue: "Tháng 12", ans: "december" }
         ]
       },
       {
-        title: "C. Quốc gia, Môn học & Địa điểm / Hoạt động",
+        title: "C. Quốc gia, Giờ/Số đếm, Môn học & Địa điểm",
         items: [
-          { clue: "Việt Nam (tiếng Anh)", ans: "viet nam" }, { clue: "Úc / Australia", ans: "australia" },
-          { clue: "Môn Tiếng Anh", ans: "english" }, { clue: "Môn Toán", ans: "maths" },
-          { clue: "Môn Mỹ thuật", ans: "art" }, { clue: "Môn Thể dục", ans: "pe" },
-          { clue: "Bãi biển", ans: "beach" }, { clue: "Vùng quê / nông thôn", ans: "countryside" }
+          { clue: "Việt Nam", ans: "viet nam" }, { clue: "Úc", ans: "australia" }, { clue: "Nhật Bản", ans: "japan" },
+          { clue: "7 giờ 15 (chữ)", ans: "seven fifteen" }, { clue: "Môn Tiếng Anh", ans: "english" }, { clue: "Môn Toán", ans: "maths" },
+          { clue: "Môn Mỹ thuật", ans: "art" }, { clue: "Bãi biển", ans: "beach" }, { clue: "Vùng quê", ans: "countryside" }
         ]
       }
     ];
@@ -550,11 +753,12 @@
     ];
 
     const shortAnswerItems = [
-      { clue: "1. Where are you from? (Gợi ý: Việt Nam)", accept: ["i'm from viet nam", "im from viet nam", "i am from viet nam"], sample: "I'm from Viet Nam." },
-      { clue: "2. What time is it? (Gợi ý: 7 giờ 15)", accept: ["it's seven fifteen", "its seven fifteen", "it is seven fifteen", "7:15"], sample: "It's seven fifteen." },
-      { clue: "3. Can you swim? (Gợi ý: Có, mình làm được)", accept: ["yes, i can", "yes i can"], sample: "Yes, I can." },
-      { clue: "4. What's your favourite subject? (Gợi ý: Tiếng Anh)", accept: ["it's english", "my favourite subject is english", "english"], sample: "It's English." },
-      { clue: "5. Where were you last summer? (Gợi ý: ở vùng quê)", accept: ["i was in the countryside", "in the countryside"], sample: "I was in the countryside." }
+      { clue: "1. Where are you from? (Việt Nam)", accept: ["i'm from viet nam", "im from viet nam", "i am from viet nam"], sample: "I'm from Viet Nam." },
+      { clue: "2. What time is it? (7:15)", accept: ["it's seven fifteen", "its seven fifteen", "7:15"], sample: "It's seven fifteen." },
+      { clue: "3. Can you swim? (Có)", accept: ["yes, i can", "yes i can"], sample: "Yes, I can." },
+      { clue: "4. What's your favourite subject? (English)", accept: ["it's english", "english", "my favourite subject is english"], sample: "It's English." },
+      { clue: "5. When's your sports day? (November)", accept: ["it's in november", "in november"], sample: "It's in November." },
+      { clue: "6. Where were you last summer? (countryside)", accept: ["i was in the countryside", "in the countryside"], sample: "I was in the countryside." }
     ];
 
     let scrambleState = [];
@@ -573,7 +777,7 @@
           html += `
             <div class="question-box" id="sp-box-${flatIdx}" style="margin-bottom:0;">
               <div class="q-title" style="margin-bottom:6px;">${it.clue}</div>
-              <input class="text-input" id="sp-in-${flatIdx}" placeholder="Nhập từ tiếng Anh..." autocomplete="off" />
+              <input class="text-input" id="sp-in-${flatIdx}" placeholder="Nhập tiếng Anh..." autocomplete="off" />
               <div class="feedback" id="sp-fb-${flatIdx}"></div>
             </div>
           `;
@@ -601,7 +805,7 @@
         html += `
           <div class="question-box" id="sa-box-${idx}">
             <div class="q-title" style="margin-bottom:6px;">${item.clue}</div>
-            <input class="text-input" id="sa-in-${idx}" placeholder="Viết câu trả lời tiếng Anh..." autocomplete="off" />
+            <input class="text-input" id="sa-in-${idx}" placeholder="Viết câu trả lời..." autocomplete="off" />
             <div class="feedback" id="sa-fb-${idx}"></div>
           </div>
         `;
@@ -612,8 +816,7 @@
     }
 
     function pickWord(qIdx, wIdx, word, btn) {
-      btn.disabled = true;
-      btn.style.opacity = '0.4';
+      btn.disabled = true; btn.style.opacity = '0.4';
       scrambleState[qIdx].push({ word, wIdx });
       document.getElementById(`ws-strip-${qIdx}`).innerHTML = scrambleState[qIdx].map(o => `<span class="word-chip">${o.word}</span>`).join('');
     }
@@ -624,9 +827,7 @@
       document.querySelectorAll(`#ws-bank-${qIdx} button`).forEach(b => { b.disabled = false; b.style.opacity = '1'; });
     }
 
-    function norm(s) {
-      return s.trim().toLowerCase().replace(/\s+/g, ' ').replace(/[.!?]+$/, '');
-    }
+    function norm(s) { return s.trim().toLowerCase().replace(/\s+/g, ' ').replace(/[.!?]+$/, ''); }
 
     function gradeWriting() {
       let score = 0;
@@ -634,46 +835,35 @@
 
       flatSpelling.forEach((item, i) => {
         const val = norm(document.getElementById(`sp-in-${i}`).value);
-        const b = document.getElementById(`sp-box-${i}`);
-        const fb = document.getElementById(`sp-fb-${i}`);
+        const b = document.getElementById(`sp-box-${i}`), fb = document.getElementById(`sp-fb-${i}`);
         b.classList.remove('correct', 'wrong');
-        if (val === norm(item.ans)) {
-          score++; b.classList.add('correct'); fb.className = 'feedback ok'; fb.textContent = '✅ Đúng!';
-        } else {
-          b.classList.add('wrong'); fb.className = 'feedback no'; fb.textContent = `❌ ${item.ans}`;
-        }
+        if (val === norm(item.ans)) { score++; b.classList.add('correct'); fb.className = 'feedback ok'; fb.textContent = '✅ Đúng!'; }
+        else { b.classList.add('wrong'); fb.className = 'feedback no'; fb.textContent = `❌ ${item.ans}`; }
       });
 
       scrambleItems.forEach((item, i) => {
         const val = norm(scrambleState[i].map(x => x.word).join(' '));
-        const b = document.getElementById(`ws-box-${i}`);
-        const fb = document.getElementById(`ws-fb-${i}`);
+        const b = document.getElementById(`ws-box-${i}`), fb = document.getElementById(`ws-fb-${i}`);
         b.classList.remove('correct', 'wrong');
-        if (val === norm(item.ans)) {
-          score++; b.classList.add('correct'); fb.className = 'feedback ok'; fb.textContent = '✅ Chính xác!';
-        } else {
-          b.classList.add('wrong'); fb.className = 'feedback no'; fb.textContent = `❌ Đáp án: ${item.ans}`;
-        }
+        if (val === norm(item.ans)) { score++; b.classList.add('correct'); fb.className = 'feedback ok'; fb.textContent = '✅ Chính xác!'; }
+        else { b.classList.add('wrong'); fb.className = 'feedback no'; fb.textContent = `❌ ${item.ans}`; }
       });
 
       shortAnswerItems.forEach((item, i) => {
         const val = norm(document.getElementById(`sa-in-${i}`).value);
-        const b = document.getElementById(`sa-box-${i}`);
-        const fb = document.getElementById(`sa-fb-${i}`);
+        const b = document.getElementById(`sa-box-${i}`), fb = document.getElementById(`sa-fb-${i}`);
         b.classList.remove('correct', 'wrong');
-        if (item.accept.some(a => norm(a) === val)) {
-          score++; b.classList.add('correct'); fb.className = 'feedback ok'; fb.textContent = '✅ Chính xác!';
-        } else {
-          b.classList.add('wrong'); fb.className = 'feedback no'; fb.textContent = `❌ Mẫu: ${item.sample}`;
-        }
+        if (item.accept.some(a => norm(a) === val)) { score++; b.classList.add('correct'); fb.className = 'feedback ok'; fb.textContent = '✅ Chính xác!'; }
+        else { b.classList.add('wrong'); fb.className = 'feedback no'; fb.textContent = `❌ Mẫu: ${item.sample}`; }
       });
 
+      playChime(score >= total / 2);
       const res = document.getElementById('writingResult');
-      res.textContent = `Kết quả Viết của cô chủ Min Minh Trúc: ${score} / ${total} mục đúng (${((score / total) * 10).toFixed(1)} điểm)`;
+      res.textContent = `Kết quả Viết của cô chủ Min Minh Trúc: ${score} / ${total} (${((score / total) * 10).toFixed(1)} điểm)`;
       res.classList.add('show');
     }
 
-    // RANDOM EXAM POOL (24 questions)
+    // 5. RANDOM EXAM POOL (30 questions -> pick 12)
     const examPool = [
       { type: 'listen', audio: "I'm from Japan.", q: "[Nghe] Where is she from?", opts: ["Japan", "Australia", "Thailand"], ans: "Japan" },
       { type: 'listen', audio: "I get up at six o'clock.", q: "[Nghe] What time does he get up?", opts: ["6:00", "6:30", "7:00"], ans: "6:00" },
@@ -681,30 +871,33 @@
       { type: 'listen', audio: "Today is Friday. I have Art.", q: "[Nghe] What day is it today?", opts: ["Friday", "Monday", "Sunday"], ans: "Friday" },
       { type: 'listen', audio: "My birthday is in December.", q: "[Nghe] When is her birthday?", opts: ["December", "April", "July"], ans: "December" },
       { type: 'listen', audio: "I want some milk, please.", q: "[Nghe] What does she want to drink?", opts: ["Milk", "Lemonade", "Water"], ans: "Milk" },
+      { type: 'listen', audio: "I can ride a bike.", q: "[Nghe] What can he do?", opts: ["Ride a bike", "Swim", "Sing"], ans: "Ride a bike" },
+      { type: 'listen', audio: "I was at the zoo last weekend.", q: "[Nghe] Where was she last weekend?", opts: ["At the zoo", "At school", "On the beach"], ans: "At the zoo" },
       { type: 'mc', q: "[Nói] What day is it today?", opts: ["It's Tuesday.", "It's in May.", "I can swim."], ans: "It's Tuesday." },
       { type: 'mc', q: "[Nói] Why do you like Art?", opts: ["Because I want to be a painter.", "I have Art on Friday.", "It's in the village."], ans: "Because I want to be a painter." },
       { type: 'mc', q: "[Nói] Where are you from?", opts: ["I'm from Viet Nam.", "I'm nine.", "In the city."], ans: "I'm from Viet Nam." },
       { type: 'mc', q: "[Nói] Can you ride a bike?", opts: ["Yes, I can.", "It's 7:00.", "In July."], ans: "Yes, I can." },
       { type: 'mc', q: "[Nói] What subjects do you have today?", opts: ["English and Maths.", "On the beach.", "In November."], ans: "English and Maths." },
       { type: 'mc', q: "[Nói] When's your sports day?", opts: ["It's in November.", "I'm from Japan.", "Yes, I was."], ans: "It's in November." },
+      { type: 'mc', q: "[Nói] What do you do on Sundays?", opts: ["I visit my grandparents.", "It's 6:30.", "From America."], ans: "I visit my grandparents." },
       { type: 'mc', q: "[Đọc] How many playgrounds are there? – ___ two.", opts: ["There are", "There is", "It is"], ans: "There are" },
       { type: 'mc', q: "[Đọc] Where ___ you last summer? – I was at the beach.", opts: ["were", "was", "are"], ans: "were" },
       { type: 'mc', q: "[Đọc] What do you want to drink?", opts: ["Some lemonade, please.", "Some chicken, please.", "In the city."], ans: "Some lemonade, please." },
       { type: 'mc', q: "[Đọc] Where's your school?", opts: ["It's in the mountains.", "I have PE.", "At 6:30."], ans: "It's in the mountains." },
       { type: 'mc', q: "[Đọc] Was she at the zoo yesterday?", opts: ["No, she wasn't.", "In October.", "I can cook."], ans: "No, she wasn't." },
       { type: 'mc', q: "[Đọc] When do you have Music?", opts: ["On Wednesdays.", "From Australia.", "Yes, I do."], ans: "On Wednesdays." },
+      { type: 'mc', q: "[Đọc] Is your sports day in May?", opts: ["No, it isn't.", "I'm from Viet Nam.", "At 7:15."], ans: "No, it isn't." },
       { type: 'mc', q: "[Viết] Chọn từ viết đúng chính tả:", opts: ["Wednesday", "Wendsday", "Wenesday"], ans: "Wednesday" },
       { type: 'mc', q: "[Viết] Chọn câu đúng ngữ pháp:", opts: ["When is your birthday?", "When your birthday is?", "When birthday is your?"], ans: "When is your birthday?" },
       { type: 'mc', q: "[Viết] Chọn tháng viết đúng:", opts: ["February", "Febuary", "Febrary"], ans: "February" },
       { type: 'mc', q: "[Viết] Chọn thứ viết đúng:", opts: ["Thursday", "Thrusday", "Tursday"], ans: "Thursday" },
       { type: 'mc', q: "[Viết] Chọn từ chỉ địa điểm đúng:", opts: ["countryside", "contryside", "countriside"], ans: "countryside" },
-      { type: 'mc', q: "[Viết] Chọn câu đúng ngữ pháp:", opts: ["Where were you last summer?", "Where was you last summer?", "Where you were last summer?"], ans: "Where were you last summer?" }
+      { type: 'mc', q: "[Viết] Chọn câu đúng ngữ pháp:", opts: ["Where were you last summer?", "Where was you last summer?", "Where you were last summer?"], ans: "Where were you last summer?" },
+      { type: 'mc', q: "[Viết] Chọn từ chỉ môn học đúng:", opts: ["Vietnamese", "Vietnames", "Vietnamise"], ans: "Vietnamese" },
+      { type: 'mc', q: "[Viết] Chọn tháng 12 đúng:", opts: ["December", "Dicember", "Desember"], ans: "December" }
     ];
 
-    let activeExam = [];
-    let examCounter = 0;
-    let examTimer = null;
-    let examSeconds = 900;
+    let activeExam = [], examCounter = 0, examTimer = null, examSeconds = 900;
 
     function startExam(forceNew) {
       if (examTimer) clearInterval(examTimer);
@@ -718,16 +911,16 @@
 
       if (forceNew || activeExam.length === 0) {
         examCounter++;
-        activeExam = shuffleArray(examPool).slice(0, 10).map((item, i) => {
+        activeExam = shuffleArray(examPool).slice(0, 12).map((item, i) => {
           const shuffledOpts = shuffleArray(item.opts);
           return { ...item, qNum: i + 1, opts: shuffledOpts, ansIdx: shuffledOpts.indexOf(item.ans) };
         });
-        document.getElementById('examMeta').textContent = `🎲 Đề số #${examCounter} • Bốc ngẫu nhiên 10 câu từ ngân hàng ${examPool.length} câu`;
+        document.getElementById('examMeta').textContent = `🎲 Đề số #${examCounter} • Bốc ngẫu nhiên 12 câu từ ngân hàng ${examPool.length} câu`;
         document.getElementById('examContainer').innerHTML = activeExam.map((item, i) => `
           <div class="question-box" id="e-box-${i}">
             <div class="q-header">
               <span class="q-title">${item.qNum}. ${item.q}</span>
-              ${item.type === 'listen' ? `<button class="audio-btn" type="button" onclick="speakText(\`${item.audio}\`)">🔊 Nghe</button>` : ''}
+              ${item.type === 'listen' ? `<button class="audio-btn" type="button" onclick="speakText(\`${item.audio}\`, 0.9, this)">🔊 Nghe</button>` : ''}
             </div>
             <div class="options">${item.opts.map((o, j) => `<label class="opt-label"><input type="radio" name="e-${i}" value="${j}" /> ${o}</label>`).join('')}</div>
             <div class="feedback" id="e-fb-${i}"></div>
@@ -748,8 +941,7 @@
       let score = 0;
       activeExam.forEach((item, i) => {
         const picked = document.querySelector(`input[name="e-${i}"]:checked`);
-        const b = document.getElementById(`e-box-${i}`);
-        const fb = document.getElementById(`e-fb-${i}`);
+        const b = document.getElementById(`e-box-${i}`), fb = document.getElementById(`e-fb-${i}`);
         b.classList.remove('correct', 'wrong');
         if (picked && Number(picked.value) === item.ansIdx) {
           score++; b.classList.add('correct'); fb.className = 'feedback ok'; fb.textContent = '✅ Chính xác!';
@@ -757,13 +949,15 @@
           b.classList.add('wrong'); fb.className = 'feedback no'; fb.textContent = `❌ Đáp án đúng: ${item.ans}`;
         }
       });
+      const scaled = Number(((score / activeExam.length) * 10).toFixed(1));
       const prevBest = Number(localStorage.getItem(BEST_KEY) || 0);
-      if (score > prevBest) {
-        localStorage.setItem(BEST_KEY, String(score));
+      if (scaled > prevBest) {
+        localStorage.setItem(BEST_KEY, String(scaled));
         updateBestScoreDisplay();
       }
+      playChime(scaled >= 5);
       const res = document.getElementById('examResult');
-      res.textContent = `🎉 Chúc mừng cô chủ Min Minh Trúc: ${score} / 10 điểm! ${score > prevBest ? '(Kỷ lục mới!)' : ''}`;
+      res.textContent = `🎉 Chúc mừng cô chủ Min Minh Trúc: ${score}/${activeExam.length} câu (${scaled}/10 điểm)! ${scaled > prevBest ? '(Kỷ lục mới!)' : ''}`;
       res.classList.add('show');
     }
 
